@@ -1,6 +1,15 @@
+# Временные файлы
+*.log
 .DS_Store
 Thumbs.db
-node_modules/
-*.log
-.env
+
+# Настройки IDE
 .vscode/
+.idea/
+
+# Переменные окружения
+.env
+.env.local
+
+# Зависимости (если будут)
+node_modules/
